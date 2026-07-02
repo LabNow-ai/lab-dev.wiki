@@ -1,1 +1,1 @@
-Welcome to the lab-dev wiki!
+Wiki and documentation for `lab-dev`
