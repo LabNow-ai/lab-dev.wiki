@@ -31,7 +31,7 @@ graph TD
 ## Design Principles & Style Conventions
 
 When building or modifying LabNow Dockerfiles, adhere to the standard style guides. Detailed rules on instruction casings, layer caching optimizations, package management loops, and temporary development headers cleanups can be found in the:
-* **[Dockerfile Specification, Style & Best Practices Guide](file:///home/haobibo/dev/dev-labnow/lab-dev/doc/skills/labnow-docker/references/dockerfile-style-guide.md)**
+* **[Dockerfile Specification, Style & Best Practices Guide](doc/skills/labnow-docker/references/dockerfile-style-guide.md)**
 
 Common patterns:
 - **Layer Cache Optimization**: Always chain installation commands and follow immediately with `install__clean` in the *same* `RUN` instruction.
@@ -42,11 +42,11 @@ Common patterns:
 
 ## Skill Submodules
 
-This skill is split into the following technical submodules under the [references/](file:///home/haobibo/dev/dev-labnow/lab-dev/doc/skills/labnow-docker/references/) directory:
+This skill is split into the following technical submodules under the [references/](doc/skills/labnow-docker/references/) directory:
 
-- **[Dockerfile Specification, Style & Best Practices Guide](file:///home/haobibo/dev/dev-labnow/lab-dev/doc/skills/labnow-docker/references/dockerfile-style-guide.md)**: Rules and constraints governing instruction capitalization, cache optimizations, dependency indexing, and loops.
-- **[Base System Image Setup (Atom & Base)](file:///home/haobibo/dev/dev-labnow/lab-dev/doc/skills/labnow-docker/references/base-system.md)**: Details on OS setup, locale configurations, regional mirrors optimization (`script-localize.sh`), Micromamba/Conda bootstrapping, and OS python replacement.
-- **[Core Languages Stack & Profiles](file:///home/haobibo/dev/dev-labnow/lab-dev/doc/skills/labnow-docker/references/core-languages.md)**: Custom profile installations for Node/Bun/pnpm, Java/Maven, Go, Rust, Julia, R, Octave, and LaTeX.
-- **[GPU & CUDA Integration](file:///home/haobibo/dev/dev-labnow/lab-dev/doc/skills/labnow-docker/references/gpu-support.md)**: Nvidia CUDA wrapping strategy, GPU runtime utilities (`nvtop`), and PyTorch/TensorFlow/Paddle installation matching specific CUDA index wheels.
-- **[PostgreSQL Database Extensions](file:///home/haobibo/dev/dev-labnow/lab-dev/doc/skills/labnow-docker/references/database-extensions.md)**: PG extension installation via package managers (`pgxman`, `pgxnclient`) and custom source compiles (`pg_search`, `pgroonga`, `pgvectorscale`, etc.).
-- **[CI/CD Pipelines & Orchestration](file:///home/haobibo/dev/dev-labnow/lab-dev/doc/skills/labnow-docker/references/cicd-pipeline.md)**: Details on `tool.sh` CLI wrapper, dynamic branch-based tag namespaces, GHA workflows, and cross-registry mirror synchronization using `image-syncer`.
+- **[Dockerfile Specification, Style & Best Practices Guide](doc/skills/labnow-docker/references/dockerfile-style-guide.md)**: Rules and constraints governing instruction capitalization, cache optimizations, dependency indexing, and loops.
+- **[Base System Image Setup (Atom & Base)](doc/skills/labnow-docker/references/base-system.md)**: Details on OS setup, locale configurations, regional mirrors optimization (`script-localize.sh`), Micromamba/Conda bootstrapping, and OS python replacement.
+- **[Core Languages Stack & Profiles](doc/skills/labnow-docker/references/core-languages.md)**: Custom profile installations for Node/Bun/pnpm, Java/Maven, Go, Rust, Julia, R, Octave, and LaTeX.
+- **[GPU & CUDA Integration](doc/skills/labnow-docker/references/gpu-support.md)**: Nvidia CUDA wrapping strategy, GPU runtime utilities (`nvtop`), and PyTorch/TensorFlow/Paddle installation matching specific CUDA index wheels.
+- **[PostgreSQL Database Extensions](doc/skills/labnow-docker/references/database-extensions.md)**: PG extension installation via package managers (`pgxman`, `pgxnclient`) and custom source compiles (`pg_search`, `pgroonga`, `pgvectorscale`, etc.).
+- **[CI/CD Pipelines & Orchestration](doc/skills/labnow-docker/references/cicd-pipeline.md)**: Details on `tool.sh` CLI wrapper, dynamic branch-based tag namespaces, GHA workflows, and cross-registry mirror synchronization using `image-syncer`.
